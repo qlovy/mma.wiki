@@ -39,10 +39,11 @@
     "jour": "",
     "exercices": [
       ["Corde à sauter", 1, "180s", 1, "Faire ou simuler de la corde à sauter."],
-      ["Montée de jambes surélevé", 3, 10, 30, "Un pied surélevé pousser sur ce pied sans utiliser l'autre."],
-      ["Toucher d'orteil dynamique", 3, 6, 30, "Debout sur une jambe les bras surélevé, se pencher en avant et toucher ses orteils."],
-      ["Mollet dynamique", 3, 25, 30, "Le bout du pied surélevé."],
-      ["Fentes", 3, 10, 30, "Faire un grand pas, genoux de devant à angle droit."],
+      ["Montée de jambes surélevé", 4, 15, 25, "Un pied surélevé pousser sur ce pied sans utiliser l'autre. 8kg dans une main."],
+      ["Hip trust au sol", 4, 15, 25, "Sur le dos, lever les fesses ajouter 8kg sur le bassin."],
+      ["Mollet dynamique", 4, 15, 1, "Le bout du pied surélevé avec 8kg."],
+      ["Fentes", 2, 15, 25, "Faire un grand pas. Monter et descendre avec 8kg."],
+      ["Romanian deadlift", 2, 15, 25, "Enagager le dos à la montée, poussé les fesses en arrière à la descente, dos droit. 2x8kg."],
       ["Quadriceps", 2, "30s", 1, "Etirement des quadriceps"],
       ["Ischios", 1, "30s", 1, "Essayer de coller son torse à ces cuisses."],
       ["Mollets", 2, "30s", 1, "Contre un mur, une jambe en avant et l'autre en arrière, talon au sol."]
