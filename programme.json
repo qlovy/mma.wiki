@@ -38,14 +38,11 @@
     "jour": "",
     "exercices": [
       ["Corde à sauter", 1, "180s", 1, "Faire ou simuler de la corde à sauter."],
-      ["Montée de jambes surélevé", 4, 15, 25, "Un pied surélevé pousser sur ce pied sans utiliser l'autre. 8kg dans une main."],
-      ["Hip trust au sol", 4, 15, 25, "Sur le dos, lever les fesses ajouter 8kg sur le bassin."],
-      ["Mollet dynamique", 4, 15, 1, "Le bout du pied surélevé avec 8kg."],
-      ["Fentes", 2, 15, 25, "Faire un grand pas. Monter et descendre avec 8kg."],
-      ["Romanian deadlift", 2, 15, 25, "Enagager le dos à la montée, poussé les fesses en arrière à la descente, dos droit. 2x8kg."],
-      ["Quadriceps", 2, "30s", 1, "Etirement des quadriceps"],
-      ["Ischios", 1, "30s", 1, "Essayer de coller son torse à ces cuisses."],
-      ["Mollets", 2, "30s", 1, "Contre un mur, une jambe en avant et l'autre en arrière, talon au sol."]
+      ["Bulgarian split squat", 4, 10, 1, "Position fente, pied arrière sur un support, haltère dans la main du côté de la jambe."],
+      ["Romanian deadlift", 2, 15, 1, "Enagager le dos à la montée, pousser les fesses en arrière à la descente, dos droit. Haltère dans les deux mains."],
+      ["Jumping lunges", 3, 10, 1, "Position fente, sauter et alterner les pieds."],
+      ["Single leg hop", 4, 20, 1, "Sauter sur une jambe, puis changer de côté."],
+      ["Ischios", 1, "30s", 1, "Essayer de coller son torse à ces cuisses."]
     ],
     "type": ""
   }
