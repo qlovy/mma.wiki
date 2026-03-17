@@ -9,12 +9,11 @@
       ["Tourner les épaules", 1, "30s", 1, "Faire des grands cercles en avant et en arrière. Aller doucement."],
       ["Pseudo push-up", 4, 6, 45, "Le plus en avant possible. Ne pas creuser le dos."],
       ["Handstand push-up", 4, 3, 45, "Contre un mur. Descendre le plus bas possible."],
-      ["One arm assisted push-up", 4, 2, 45, "Un bras sur une surface surélevée, si possible tendu."],
-      ["L-sit", 3, "10s", 25, "Déplié les genoux au fur à mesure."],
+      ["One arm assisted push-up", 4, 3, 45, "Un bras sur une surface surélevée, si possible tendu."],
       ["Handstand", 3, 3, 25, "Se lancer pour trouver l'équilibre"],
-      ["Tuck planche", 3, "10s", 25, "Déplié au fur à mesure les genoux. Bras tendus."],
+      ["Tuck planche", 3, 4, 25, "Déplié au fur à mesure les genoux. Bras tendus."],
       ["Planche inversée", 1, "30s", 1, "Faire un sorte de pont."],
-      ["Epaule", 2, "30s", 1, "Joindre les mains dans le dos."]
+      ["Épaules", 2, "30s", 1, "Joindre les mains dans le dos."]
     ],
     "type": ""
   },
