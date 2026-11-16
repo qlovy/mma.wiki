@@ -13,6 +13,7 @@
       ["One arm push-up", 4, 1, 45, "Pompe à un bras."],
       ["Romanian deadlift", 4, 5, 30, "Dos droit. Fesses en arrière à la descente. Remonter en contractant les fesses. 10kg."],
       ["Traction", 3, 5, 30, ""],
+      ["Chin up", 3, 8, 30, ""],
       ["Planche biceps", 3, 3, 10, "Ne pas sentir de tension dans les coudes."]
     ],
     "type": ""
@@ -29,7 +30,7 @@
       ["Tuck back lever", 4, "15s", 45, "Déplié les genoux au fur à mesure."],
       ["Dips", 4, 6, 45, "Les coudes à angle droit."],
       ["Handstand", 3, 3, 30, "Tenir l'équilibre."],
-      ["Hanging", 1, "60s", 1, "Se suspendre en position classique."]
+      ["Hanging", 1, "120s", 1, "Se suspendre en position classique."]
     ],
     "type": ""
   },
